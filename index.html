@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Canada Chicken – Frango Empanado </title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- HEADER -->
+  <header class="hero">
+    <nav class="nav">
+      <h1 class="logo">Canada Chicken</h1>
+      <a href="#menu" class="btn-outline">Ver Menu</a>
+    </nav>
+    <div class="hero-content">
+      <h2>Frango Empanado Crocante</h2>
+      <p>Peça online e receba rápido em sua casa.</p>
+      <a href="#menu" class="btn-primary">Faça Seu Pedido</a>
+    </div>
+  </header>
+
+  <!-- MENU -->
+  <section id="menu" class="menu">
+  <h3 class="escolha">Escolha Seu Combo</h3>
+  <div class="menu-cards">
+    <div class="menu-card" data-preco="12.90">
+      <img src="assets/combo individual.jpeg" alt="Combo Individual" class="menu-img">
+      <h4>Combo Individual</h4>
+      <p>1 pedaço de frango + acompanhamento + bebida</p>
+      <button class="btn-primary select-product">Selecionar</button>
+    </div>
+    <div class="menu-card" data-preco="22.90">
+      <img src="assets/combo duplo.jpeg" alt="Combo Duplo" class="menu-img">
+      <h4>Combo Duplo</h4>
+      <p>2 pedaços de frango + acompanhamento + bebida</p>
+      <button class="btn-primary select-product">Selecionar</button>
+    </div>
+    <div class="menu-card" data-preco="39.90">
+      <img src="assets/combo familia.jpeg" alt="Combo Família" class="menu-img">
+      <h4>Combo Família</h4>
+      <p>5 pedaços de frango + 2 acompanhamentos + 3 bebidas</p>
+      <button class="btn-primary select-product">Selecionar</button>
+    </div>
+  </div>
+</section>
+
+  <!-- MONTAGEM DE PEDIDO -->
+  <section id="pedido" class="pedido">
+    <h3>Monte Seu Pedido</h3>
+    <form id="form-pedido">
+      <div class="form-group">
+        <label for="acompanhamento">Acompanhamento:</label>
+        <select id="acompanhamento" required>
+          <option value="">Selecione</option>
+          <option value="batata-frita">Batata Frita</option>
+          <option value="arroz">Arroz</option>
+          <option value="pure">Purê</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label for="molho">Molho:</label>
+        <select id="molho" required>
+          <option value="">Selecione</option>
+          <option value="barbecue">Barbecue</option>
+          <option value="maionese">Maionese</option>
+          <option value="picante">Picante</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label for="bebida">Bebida (opcional):</label>
+        <select id="bebida">
+          <option value="">Nenhuma</option>
+          <option value="coca-cola">Coca-Cola</option>
+          <option value="agua">Água</option>
+          <option value="suco">Suco</option>
+        </select>
+      </div>
+      <button type="submit" class="btn-primary">Adicionar ao Carrinho</button>
+    </form>
+  </section>
+
+  
+ <!-- Carrinho Lateral -->
+<div id="carrinho-lateral" class="carrinho-lateral">
+  <div class="carrinho-header">
+    <h3>Seu Carrinho</h3>
+    <button id="fechar-carrinho">&times;</button>
+  </div>
+  <div id="itens-carrinho-lateral">
+    <p>Nenhum item adicionado ainda.</p>
+  </div>
+  <div class="total-carrinho">
+    <p>Total: €<span id="total-carrinho">0.00</span></p>
+    <button id="finalizar-lateral" class="btn-primary">Finalizar Pedido</button>
+  </div>
+</div>
+
+<!-- Botão abrir carrinho fixo -->
+<button id="abrir-carrinho" class="btn-primary carrinho-fixo">🛒 Carrinho</button>
+
+
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <p>© 2025 Canada Chicken • Frango Empanado Crocante</p>
+  </footer>
+
+  <!-- SCRIPT JS -->
+  <script src="script.js"></script>
+</body>
+</html>
